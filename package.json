@@ -1,0 +1,20 @@
+{
+  "name": "devoir",
+  "version": "1.0.0",
+  "description": "mondevoir",
+  "homepage": "https://github.com/Zaraye-tech/Devoir#readme",
+  "bugs": {
+    "url": "https://github.com/Zaraye-tech/Devoir/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zaraye-tech/Devoir.git"
+  },
+  "license": "ISC",
+  "author": "Zaye",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
